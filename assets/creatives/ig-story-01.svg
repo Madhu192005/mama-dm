@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <rect width="1080" height="1920" fill="#e9f5ee" />
+  <circle cx="920" cy="220" r="220" fill="#74c69d" opacity="0.2" />
+  <rect x="80" y="100" width="920" height="1720" rx="56" fill="#ffffff" stroke="#74c69d" stroke-width="5" />
+  <rect x="150" y="180" width="380" height="64" rx="32" fill="#faf7f2" />
+  <text x="340" y="222" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="bold" fill="#1b4332" text-anchor="middle">IG STORY • 01/10</text>
+  <text x="540" y="450" font-family="Segoe UI, Arial, sans-serif" font-size="60" font-weight="bold" fill="#1b4332" text-anchor="middle">AM vs PM Poll</text>
+  <text x="540" y="540" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#52606d" text-anchor="middle">Which routine are you more consistent with?</text>
+  <rect x="180" y="660" width="720" height="120" rx="24" fill="#faf7f2" stroke="#74c69d" stroke-width="4" /><text x="540" y="732" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="bold" fill="#1b4332" text-anchor="middle">Tap to Interact • Daily Routine</text>
+  <rect x="200" y="1480" width="680" height="104" rx="52" fill="#40916c" />
+  <text x="540" y="1544" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="bold" fill="#ffffff" text-anchor="middle">Vote: Morning / Night</text>
+  <text x="540" y="1720" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#52606d" text-anchor="middle">Proposed Educational Concept • #GlowWithConfidence</text>
+</svg>

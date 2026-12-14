@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mamaearth – Glow With Confidence | 12-Slide Presentation</title>
+  <style>
+    :root {
+      --green-dark: #1b4332;
+      --green-primary: #2d6a4f;
+      --green-medium: #40916c;
+      --green-soft: #e9f5ee;
+      --cream-bg: #faf7f2;
+      --text-dark: #1f2933;
+      --text-muted: #52606d;
+      --border: #dce5df;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+      background: #14281d;
+      color: var(--text-dark);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .deck-controls {
+      width: 100%;
+      max-width: 1020px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 0.85rem;
+      color: #fff;
+    }
+    .btn {
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--green-medium);
+      background: var(--green-primary);
+      color: #fff;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn:hover { background: var(--green-medium); }
+    .btn-ghost { background: transparent; border-color: rgba(255,255,255,0.35); }
+    .deck-stage {
+      width: 100%;
+      max-width: 1020px;
+    }
+    .slide {
+      display: none;
+      background: var(--cream-bg);
+      border-radius: 16px;
+      min-height: 560px;
+      padding: 2.75rem 3rem;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      flex-direction: column;
+      justify-content: space-between;
+      border: 2px solid var(--green-medium);
+    }
+    .slide.active { display: flex; }
+    .slide-title-cover {
+      background: linear-gradient(135deg, var(--green-dark), var(--green-primary));
+      color: #fff;
+    }
+    .slide-tag {
+      display: inline-block;
+      background: var(--green-soft);
+      color: var(--green-dark);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.75rem;
+    }
+    .slide-title-cover .slide-tag { background: rgba(255,255,255,0.2); color: #fff; }
+    .slide h1 { font-size: 2.5rem; line-height: 1.2; margin-bottom: 0.75rem; }
+    .slide h2 { font-size: 1.75rem; color: var(--green-dark); margin-bottom: 1rem; }
+    .slide p, .slide li { font-size: 1rem; color: var(--text-muted); line-height: 1.55; }
+    .slide-title-cover p { color: var(--green-soft); font-size: 1.15rem; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.85rem; }
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.1rem;
+    }
+    .card h3 { color: var(--green-dark); font-size: 1.05rem; margin-bottom: 0.4rem; }
+    .card ul { padding-left: 1.15rem; }
+    .slide-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 1.5rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+    .slide-title-cover .slide-footer { border-top-color: rgba(255,255,255,0.2); color: var(--green-soft); }
+    .thumb-img { width: 100%; max-height: 190px; object-fit: contain; border-radius: 8px; background: #fff; border: 1px solid var(--border); padding: 0.35rem; }
+    @media (max-width: 768px) {
+      .slide { padding: 1.5rem; min-height: 480px; }
+      .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { background: #fff; padding: 0; display: block; }
+      .deck-controls { display: none !important; }
+      .slide {
+        display: flex !important;
+        page-break-after: always;
+        box-shadow: none;
+        min-height: 92vh;
+        margin-bottom: 1rem;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="deck-controls">
+    <div>
+      <a href="index.html" class="btn btn-ghost">← Back to Portfolio</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <button id="prevSlideBtn" class="btn" type="button">← Prev</button>
+      <span id="slideCounter" style="font-weight:700; min-width:95px; text-align:center;">Slide 1 / 12</span>
+      <button id="nextSlideBtn" class="btn" type="button">Next →</button>
+    </div>
+    <div>
+      <button onclick="window.print()" class="btn btn-ghost" type="button">Print / Save PDF</button>
+    </div>
+  </div>
+
+  <main class="deck-stage">
+    <!-- SLIDE 1: TITLE -->
+    <section class="slide slide-title-cover active">
+      <div>
+        <span class="slide-tag">Digital Marketing Portfolio Presentation</span>
+        <h1>Mamaearth – Glow With Confidence</h1>
+        <p>Proposed 30-Day Skincare &amp; Face Care Campaign Strategy • India</p>
+      </div>
+      <div class="grid-3">
+        <div class="card" style="background:rgba(255,255,255,0.12); border-color:rgba(255,255,255,0.2);">
+          <h3 style="color:#fff;">Category</h3><p style="color:#e9f5ee;">Skincare &amp; Face Care</p>
+        </div>
+        <div class="card" style="background:rgba(255,255,255,0.12); border-color:rgba(255,255,255,0.2);">
+          <h3 style="color:#fff;">Market</h3><p style="color:#e9f5ee;">India (Metro &amp; Tier-2)</p>
+        </div>
+        <div class="card" style="background:rgba(255,255,255,0.12); border-color:rgba(255,255,255,0.2);">
+          <h3 style="color:#fff;">Scope</h3><p style="color:#e9f5ee;">Educational / Hypothetical Data</p>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>Proposed Student Portfolio Project (Not Official)</span>
+        <span>Slide 1 of 12</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: BRAND OVERVIEW -->
+    <section class="slide">
+      <div>
+        <span class="slide-tag">02 • Brand Overview</span>
+        <h2>Accessible Everyday Face Care in India</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Brand Positioning</h3>
+            <p>Nature-inspired, approachable personal care built for young Indian shoppers in Metro and Tier-2 cities at mass-premium pricing (INR 250–600).</p>
+          </div>
+          <div class="card">
+            <h3>Campaign Opportunity</h3>
+            <p>Many beginners feel overwhelmed by 10-step routines. Our opportunity is to own the calm, consistent <strong>3-step daily habit</strong>.</p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer"><span>Mamaearth – Glow With Confidence</span><span>Slide 2 of 12</span></div>
+    </section>
+
+    <!-- SLIDE 3: CAMPAIGN CONCEPT -->
+    <section class="slide">
+      <div>
+        <span class="slide-tag">03 • Campaign Concept</span>
+        <h2>"Glow With Confidence" — Cleanse • Hydrate • Protect</h2>
+        <div class="grid-3">
+          <div class="card"><h3>Core Message</h3><p>Consistency over complexity. Show up for your skin in 3–5 minutes a day.</p></div>
+          <div class="card"><h3>Tone &amp; Visuals</h3><p>Calm green, white, and cream palette; realistic everyday skin without exaggerated claims.</p></div>
+          <div class="card"><h3>30-Day Goal</h3><p>Educate, spark community conversation, and build habit-driven consideration.</p></div>
+        </div>
+      </div>
+      <div class="slide-footer"><span>Mamaearth – Glow With Confidence</span><span>Slide 3 of 12</span></div>
+    </section>
+
+    <!-- SLIDE 4: TARGET AUDIENCE -->
+    <section class="slide">
+      <div>
+        <span class="slide-tag">04 • Target Audience</span>
+        <h2>4 Segments &amp; 3 Customer Personas</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>4 Audience Segments</h3>
+            <ul>
+              <li>College &amp; First-Job Youth (18–24)</li>
+              <li>Urban Young Professionals (25–34)</li>
+              <li>Regional &amp; Vernacular Shoppers (22–38)</li>
+              <li>Busy Homemakers &amp; Parents (28–42)</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>3 Core Personas</h3>
+            <ul>
+              <li><strong>Aarav / Ananya (21, Pune):</strong> Skincare Starter</li>
+              <li><strong>Meera (29, Bengaluru):</strong> Ingredient-Conscious Pro</li>
+              <li><strong>Kavita (35, Jaipur):</strong> Practical Family Buyer</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer"><span>Mamaearth – Glow With Confidence</span><span>Slide 4 of 12</span></div>
+    </section>
+
+    <!-- SLIDE 5: COMPETITOR ANALYSIS -->
+    <section class="slide">
+      <div>
+        <span class="slide-tag">05 • Competitor Analysis</span>
+        <h2>Category Landscape (Hypothetical Positioning)</h2>
+        <div class="grid-4">
+          <div class="card"><h3>Mamaearth</h3><p>Accessible natural-inspired everyday routines (INR 250–600).</p></div>
+          <div class="card"><h3>Minimalist</h3><p>Clinical, percentage-led active ingredient focus (INR 299–699).</p></div>
+          <div class="card"><h3>Plum</h3><p>100% vegan, playful clean beauty community (INR 275–650).</p></div>
+          <div class="card"><h3>Dot &amp; Key</h3><p>Aesthetic fruit + active Gen-Z skincare (INR 395–795).</p></div>
+        </div>
+      </div>
+      <div class="slide-footer"><span>Mamaearth – Glow With Confidence</span><span>Slide 5 of 12</span></div>
+    </section>
+
+    <!-- SLIDE 6: SOCIAL MEDIA STRATEGY -->
+    <section class="slide">
+      <div>
+        <span class="slide-tag">06 • Social Media Strategy</span>
+        <h2>Channel Mix &amp; 5 Content Pillars</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Channel Allocation</h3>
+            <ul>
+              <li><strong>Instagram (54%):</strong> Reels, Carousels, Story Polls</li>
+              <li><strong>YouTube Shorts (30%):</strong> 60s tutorials &amp; Hindi explainers</li>
+              <li><strong>Facebook (12%):</strong> Family checklists &amp; Q&amp;As</li>
+              <li><strong>Pinterest / Blog (4%):</strong> Evergreen routine guides</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>5 Content Pillars</h3>
+            <ul>
+              <li>Skincare Education (25%)</li>
+              <li>Ingredient Transparency (20%)</li>
+              <li>Daily Glow Routines (25%)</li>
+              <li>Confidence &amp; Lifestyle (15%)</li>
+              <li>Community &amp; UGC (15%)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer"><span>Mamaearth – Glow With Confidence</span><span>Slide 6 of 12</span></div>
+    </section>
+
+    <!-- SLIDE 7: CONTENT CALENDAR -->
+    <section class="slide">
+      <div>
+        <span class="slide-tag">07 • 30-Day Content Calendar</span>
+        <h2>Four Weekly Campaign Phases</h2>
+        <div class="grid-4">
+          <div class="card"><h3>Week 1 (Days 1–7)</h3><p>Tease &amp; Launch: 3-step routine reveal &amp; AM/PM quiz.</p></div>
+          <div class="card"><h3>Week 2 (Days 8–14)</h3><p>Education: Layering order, gentle cleansers, humidity tips.</p></div>
+          <div class="card"><h3>Week 3 (Days 15–21)</h3><p>Creator &amp; Community: Regional Hindi Shorts &amp; Nano GRWM.</p></div>
+          <div class="card"><h3>Week 4 (Days 22–30)</h3><p>Habit &amp; Finale: Mistake busting &amp; 30-day routine recap.</p></div>
+        </div>
+      </div>
+      <div class="slide-footer"><span>Mamaearth – Glow With Confidence</span><span>Slide 7 of 12</span></div>
+    </section>
+
+    <!-- SLIDE 8: CREATIVE CAMPAIGN EXAMPLES -->
+    <section class="slide">
+      <div>
+        <span class="slide-tag">08 • Creative Campaign Examples (69 Total Assets)</span>
+        <h2>Selected Visual Mockups</h2>
+        <div class="grid-3">
+          <div class="card">
+            <img class="thumb-img" src="assets/creatives/ig-static-01.svg" alt="IG Static Mockup" />
+            <p style="margin-top:0.4rem; font-size:0.85rem;"><strong>IG Static (1080×1080)</strong></p>
+          </div>
+          <div class="card">
+            <img class="thumb-img" src="assets/creatives/ig-carousel-01-s1.svg" alt="Carousel Slide Mockup" />
+            <p style="margin-top:0.4rem; font-size:0.85rem;"><strong>Carousel Slide (1080×1080)</strong></p>
+          </div>
+          <div class="card">
+            <img class="thumb-img" src="assets/creatives/li-graphic-01.svg" alt="LinkedIn Graphic Mockup" />
+            <p style="margin-top:0.4rem; font-size:0.85rem;"><strong>LinkedIn Graphic (1200×627)</strong></p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer"><span>Mamaearth – Glow With Confidence</span><span>Slide 8 of 12</span></div>
+    </section>
+
+    <!-- SLIDE 9: INFLUENCER STRATEGY -->
+    <section class="slide">
+      <div>
+        <span class="slide-tag">09 • Influencer Strategy</span>
+        <h2>Tiered Creator Plan &amp; Hypothetical ₹1.50L* Budget</h2>
+        <div class="grid-3">
+          <div class="card"><h3>Nano (30% • ₹45K*)</h3><p>10 hypothetical creators in Tier-2 cities for peer GRWM trust.</p></div>
+          <div class="card"><h3>Micro (45% • ₹67.5K*)</h3><p>6 hypothetical creators for routine walkthroughs &amp; ingredient literacy.</p></div>
+          <div class="card"><h3>Macro (25% • ₹37.5K*)</h3><p>2 hypothetical metro voices for launch-week awareness &amp; Q&amp;A.</p></div>
+        </div>
+      </div>
+      <div class="slide-footer"><span>Mamaearth – Glow With Confidence</span><span>Slide 9 of 12</span></div>
+    </section>
+
+    <!-- SLIDE 10: SOCIAL LISTENING -->
+    <section class="slide">
+      <div>
+        <span class="slide-tag">10 • Social Listening</span>
+        <h2>Simulated Sentiment &amp; Response Playbook</h2>
+        <div class="grid-3">
+          <div class="card"><h3>64% Positive*</h3><p>Appreciation for simple 3-step routine explanations.</p></div>
+          <div class="card"><h3>25% Neutral*</h3><p>Questions on oily vs. dry skin textures &amp; layering order.</p></div>
+          <div class="card"><h3>11% Negative*</h3><p>Delivery/pump feedback handled politely within 4-hour SLA.</p></div>
+        </div>
+      </div>
+      <div class="slide-footer"><span>Mamaearth – Glow With Confidence</span><span>Slide 10 of 12</span></div>
+    </section>
+
+    <!-- SLIDE 11: CAMPAIGN ANALYTICS -->
+    <section class="slide">
+      <div>
+        <span class="slide-tag">11 • Campaign Analytics (Hypothetical)</span>
+        <h2>Projected 30-Day Performance KPIs</h2>
+        <div class="grid-4">
+          <div class="card"><h3>1.45M*</h3><p>Projected Reach across all channels</p></div>
+          <div class="card"><h3>4.8%*</h3><p>Simulated Engagement Rate</p></div>
+          <div class="card"><h3>620K*</h3><p>Projected Reels &amp; Shorts Views</p></div>
+          <div class="card"><h3>2.4%*</h3><p>Simulated Link CTR</p></div>
+        </div>
+      </div>
+      <div class="slide-footer"><span>Mamaearth – Glow With Confidence</span><span>Slide 11 of 12</span></div>
+    </section>
+
+    <!-- SLIDE 12: CONCLUSION & RECOMMENDATIONS -->
+    <section class="slide">
+      <div>
+        <span class="slide-tag">12 • Conclusion &amp; Recommendations</span>
+        <h2>Key Takeaways &amp; Next Steps</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Strategic Recommendations</h3>
+            <ul>
+              <li>Prioritize Instagram Reels &amp; YouTube Shorts (84% focus).</li>
+              <li>Invest 75% of creator budget in Nano &amp; Micro tiers.</li>
+              <li>Convert social listening FAQs into weekly Carousels.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Educational Disclaimer</h3>
+            <p>All metrics, creator profiles, and creative mockups are hypothetical portfolio deliverables. No real campaign was published.</p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer"><span>Mamaearth – Glow With Confidence</span><span>Slide 12 of 12</span></div>
+    </section>
+  </main>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll(".slide"));
+    const counter = document.getElementById("slideCounter");
+    const prevBtn = document.getElementById("prevSlideBtn");
+    const nextBtn = document.getElementById("nextSlideBtn");
+    let current = 0;
+
+    function showSlide(index) {
+      current = (index + slides.length) % slides.length;
+      slides.forEach((s, i) => s.classList.toggle("active", i === current));
+      counter.textContent = `Slide ${current + 1} / ${slides.length}`;
+    }
+
+    prevBtn.addEventListener("click", () => showSlide(current - 1));
+    nextBtn.addEventListener("click", () => showSlide(current + 1));
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") showSlide(current + 1);
+      if (e.key === "ArrowLeft") showSlide(current - 1);
+    });
+  </script>
+</body>
+</html>

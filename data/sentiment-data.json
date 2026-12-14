@@ -1,0 +1,77 @@
+{
+  "disclaimer": "Hypothetical social listening tracker and sentiment dataset for educational analysis.",
+  "totalMentions": 4250,
+  "sentimentBreakdown": {
+    "labels": ["Positive", "Neutral", "Negative"],
+    "values": [64, 25, 11]
+  },
+  "topicVolumes": {
+    "labels": [
+      "Morning Routine Tips",
+      "Gentle Ingredients",
+      "Packaging & Texture",
+      "Price & Value",
+      "Delivery / Availability"
+    ],
+    "values": [1320, 1080, 790, 640, 420]
+  },
+  "sampleThemes": [
+    {
+      "sentiment": "Positive",
+      "theme": "Appreciation for simple 3-step face care explanations",
+      "action": "Amplify top routine carousels and pin helpful FAQ comments."
+    },
+    {
+      "sentiment": "Neutral",
+      "theme": "Questions about choosing between cleanser variants for oily vs. dry skin",
+      "action": "Share a clear routine-matching guide without making medical claims."
+    },
+    {
+      "sentiment": "Negative",
+      "theme": "Occasional feedback on packaging pump or delivery delays",
+      "action": "Acknowledge politely within 4 hours and direct to official support channels."
+    }
+  ],
+  "listeningTracker": [
+    {
+      "keywordGroup": "#GlowWithConfidence & Brand Mentions",
+      "platforms": "Instagram, YouTube Shorts",
+      "monitoringCadence": "Daily (Morning & Evening)",
+      "escalationRule": "Flag any product-experience issue > 3 mentions/day"
+    },
+    {
+      "keywordGroup": "Ingredient Queries (Vitamin C, Turmeric, Niacinamide)",
+      "platforms": "Instagram Comments, YouTube",
+      "monitoringCadence": "Every 48 Hours",
+      "escalationRule": "Turn top 5 recurring questions into Carousel/Story FAQs"
+    },
+    {
+      "keywordGroup": "Category Conversations (3-Step Routine, Indian Humidity)",
+      "platforms": "Instagram, Facebook, Reddit/Blogs",
+      "monitoringCadence": "Weekly Digest",
+      "escalationRule": "Adjust Week 3–4 educational hooks based on trending topics"
+    }
+  ],
+  "sampleComments": [
+    { "id": 1, "platform": "Instagram", "sentiment": "Positive", "comment": "Finally a 3-step morning routine that doesn't feel overwhelming for college!", "response": "Thank and encourage consistency." },
+    { "id": 2, "platform": "YouTube Shorts", "sentiment": "Positive", "comment": "Loved how clearly the cleanser vs. moisturizer order was explained.", "response": "Pin comment & share Carousel link." },
+    { "id": 3, "platform": "Instagram", "sentiment": "Neutral", "comment": "Can someone with combination skin use the gel-based moisturizer in Mumbai humidity?", "response": "Share lightweight texture guide." },
+    { "id": 4, "platform": "Facebook", "sentiment": "Positive", "comment": "Simple, affordable, and easy to follow before heading to office.", "response": "Like & thank for sharing." },
+    { "id": 5, "platform": "Instagram", "sentiment": "Negative", "comment": "My bottle pump felt a little stiff on the first use.", "response": "Apologize politely & share support DM." },
+    { "id": 6, "platform": "YouTube Shorts", "sentiment": "Positive", "comment": "The Hindi routine breakdown made it so easy for my mom to follow too.", "response": "Heart comment; plan more Hindi Shorts." },
+    { "id": 7, "platform": "Instagram", "sentiment": "Neutral", "comment": "What is the difference between the Vitamin C face wash and the Ubtan one?", "response": "Reply with texture & routine comparison." },
+    { "id": 8, "platform": "Facebook", "sentiment": "Negative", "comment": "Delivery took two extra days in my pincode this week.", "response": "Acknowledge & route to order support." },
+    { "id": 9, "platform": "Instagram", "sentiment": "Positive", "comment": "The green and cream aesthetic of these posts feels so calm and refreshing.", "response": "Thank & note creative feedback." },
+    { "id": 10, "platform": "YouTube Shorts", "sentiment": "Neutral", "comment": "How many times a week should beginners exfoliate?", "response": "Recommend gentle 1–2x/week routine." },
+    { "id": 11, "platform": "Instagram", "sentiment": "Positive", "comment": "Saved the layering cheat sheet! Always confused between serum and SPF.", "response": "Reply with 'Glad it helped!'." },
+    { "id": 12, "platform": "Instagram", "sentiment": "Positive", "comment": "No exaggerated promises, just realistic everyday care. Refreshing to see.", "response": "Highlight in community story." },
+    { "id": 13, "platform": "Facebook", "sentiment": "Neutral", "comment": "Is the travel-size kit available in local stores or only online?", "response": "Share store & online availability info." },
+    { "id": 14, "platform": "Instagram", "sentiment": "Negative", "comment": "Wish the fragrance was a bit milder for sensitive noses.", "response": "Thank for feedback & log for product team." },
+    { "id": 15, "platform": "YouTube Shorts", "sentiment": "Positive", "comment": "5-minute morning routine actually fits my 8 AM lecture schedule.", "response": "Reply & ask which step is favorite." },
+    { "id": 16, "platform": "Instagram", "sentiment": "Positive", "comment": "The Pune creator's unfiltered GRWM reel felt super genuine.", "response": "Share appreciation with creator." },
+    { "id": 17, "platform": "Facebook", "sentiment": "Neutral", "comment": "Do I need to use a separate night cream if I already use a hydrating moisturizer?", "response": "Clarify simple AM/PM consistency." },
+    { "id": 18, "platform": "Instagram", "sentiment": "Positive", "comment": "Loving the #GlowWithConfidence polls on Stories every week!", "response": "Tease next week's interactive poll." },
+    { "id": 19, "platform": "YouTube Shorts", "sentiment": "Negative", "comment": "Audio was slightly low in the first 3 seconds of the Short.", "response": "Thank for catching & adjust edit levels." },
+    { "id": 20, "platform": "Instagram", "sentiment": "Positive", "comment": "Consistent 3-step habits really do make mornings feel more put-together.", "response": "Feature in Week 4 recap." }
+  ]
+}

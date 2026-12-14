@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 500" width="1600" height="500">
+  <rect width="1600" height="500" fill="#1b4332" />
+  <circle cx="1450" cy="100" r="180" fill="#74c69d" opacity="0.22" />
+  <circle cx="150" cy="420" r="150" fill="#40916c" opacity="0.18" />
+  <rect x="60" y="50" width="1480" height="400" rx="32" fill="none" stroke="#74c69d" stroke-width="4" />
+  <rect x="110" y="95" width="340" height="48" rx="24" fill="#40916c" />
+  <text x="280" y="127" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="middle">CAMPAIGN BANNER • 01/04</text>
+  <text x="110" y="235" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="bold" fill="#ffffff">Glow With Confidence</text>
+  <text x="110" y="305" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#e9f5ee">Simple 3-Step Everyday Face Care for India</text>
+  <text x="110" y="395" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="bold" fill="#e9f5ee">Proposed Educational Campaign • Skincare &amp; Face Care India</text>
+</svg>

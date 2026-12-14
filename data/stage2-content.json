@@ -1,0 +1,140 @@
+{
+  "disclaimer": "Educational Stage 2 content blueprints. Proposed scripts, outlines, and personas only.",
+  "audienceSegments": [
+    {
+      "name": "Segment 1: College & First-Job Youth (18–24)",
+      "geography": "Tier-1 & Tier-2 University Cities",
+      "behavior": "Mobile-first, discovers brands via Reels & Shorts, budget-sensitive (INR 250–450).",
+      "hook": "Quick 3-minute routines before class or commute."
+    },
+    {
+      "name": "Segment 2: Urban Young Professionals (25–34)",
+      "geography": "Metros & IT Hubs",
+      "behavior": "Researches ingredients, values clean labels, shops D2C and quick-commerce.",
+      "hook": "Gentle daily care for AC offices, dust, and screen fatigue."
+    },
+    {
+      "name": "Segment 3: Regional & Vernacular Shoppers (22–38)",
+      "geography": "Tier-2 & Tier-3 Towns",
+      "behavior": "Watches Hindi/regional YouTube Shorts & Facebook videos; values family trust.",
+      "hook": "Simple, familiar ingredients explained in everyday language."
+    },
+    {
+      "name": "Segment 4: Busy Homemakers & Parents (28–42)",
+      "geography": "Pan-India Urban & Semi-Urban",
+      "behavior": "Prefers multi-purpose, time-saving face care with reliable everyday value.",
+      "hook": "5-minute self-care that fits into busy family mornings."
+    }
+  ],
+  "personas": [
+    {
+      "name": "Aarav / Ananya — The Urban Skincare Starter",
+      "age": "21, College Student (Pune)",
+      "goals": "Wants a simple, affordable routine without 10 confusing steps.",
+      "painPoints": "Overwhelmed by conflicting social media skincare advice.",
+      "channels": "Instagram Reels, YouTube Shorts"
+    },
+    {
+      "name": "Meera — The Ingredient-Conscious Professional",
+      "age": "29, Marketing Analyst (Bengaluru)",
+      "goals": "Wants lightweight, comfortable daily hydration for humid & AC environments.",
+      "painPoints": "Distrusts exaggerated claims; reads every label carefully.",
+      "channels": "Instagram Carousels, YouTube Reviews"
+    },
+    {
+      "name": "Kavita — The Practical Family Decision-Maker",
+      "age": "35, Homemaker & Freelancer (Jaipur)",
+      "goals": "Wants trustworthy, gentle face care in Hindi/English that saves time.",
+      "painPoints": "Limited time for multi-step routines; prefers clear value packs.",
+      "channels": "YouTube Shorts, Facebook"
+    }
+  ],
+  "contentPillars": [
+    { "name": "1. Skincare Education", "share": "25%", "goal": "Teach layering order, AM/PM basics, and beginner-friendly habits." },
+    { "name": "2. Ingredient Transparency", "share": "20%", "goal": "Explain everyday ingredients (Vitamin C, Turmeric, Aloe) clearly without medical claims." },
+    { "name": "3. Daily Glow Routines", "share": "25%", "goal": "Show realistic 3-to-5-minute routines for college, office, and travel." },
+    { "name": "4. Confidence & Lifestyle", "share": "15%", "goal": "Celebrate natural skin texture and consistent self-care habits." },
+    { "name": "5. Community & UGC", "share": "15%", "goal": "Spark two-way engagement via Story polls, creator Q&As, and challenges." }
+  ],
+  "reelScripts": [
+    {
+      "id": 1,
+      "title": "3-Step Morning Glow in 180 Seconds",
+      "duration": "30 sec",
+      "hook": "0–3s: 'Still skipping skincare because you only have 3 minutes?'",
+      "body": "3–22s: Quick split-screen of Cleanse (gentle wash), Hydrate (lightweight gel), Protect (daily SPF).",
+      "cta": "22–30s: 'Save this 3-step checklist for tomorrow morning! #GlowWithConfidence'"
+    },
+    {
+      "id": 2,
+      "title": "Ingredient Spotlight: Why Turmeric & Vitamin C?",
+      "duration": "40 sec",
+      "hook": "0–4s: 'Two kitchen-inspired favorites in your daily face wash—explained simply.'",
+      "body": "4–30s: Visual text callouts explaining antioxidant & brightening-feel basics without jargon.",
+      "cta": "30–40s: 'Comment which ingredient you want us to break down next!'"
+    },
+    {
+      "id": 3,
+      "title": "College 9 AM Lecture GRWM",
+      "duration": "35 sec",
+      "hook": "0–3s: 'POV: You woke up at 8:35 AM for a 9 AM class.'",
+      "body": "3–27s: Nano creator in Pune shows fast, realistic face wash + moisturizer + lip balm routine.",
+      "cta": "27–35s: 'Tag your friend who is always running late!'"
+    },
+    {
+      "id": 4,
+      "title": "Humid Weather Face Care Swaps",
+      "duration": "45 sec",
+      "hook": "0–4s: 'Living in Mumbai or Chennai humidity? Try this lightweight texture swap.'",
+      "body": "4–35s: Side-by-side texture test of heavy cream vs. water-light gel moisturizer.",
+      "cta": "35–45s: 'Drop your city name below if humidity is your daily battle!'"
+    },
+    {
+      "id": 5,
+      "title": "5-Minute Night Wind-Down",
+      "duration": "30 sec",
+      "hook": "0–3s: 'Wash off the city dust before you scroll in bed.'",
+      "body": "3–22s: Calm evening lighting, gentle cleanse, soothing moisturizer, and water glass reminder.",
+      "cta": "22–30s: 'Share this with someone who needs a bedtime reset.'"
+    }
+  ],
+  "carouselOutlines": [
+    {
+      "id": 1,
+      "title": "The 3-Step AM Routine Blueprint",
+      "slides": "Slide 1: Hook | Slide 2: Step 1 Cleanse | Slide 3: Step 2 Hydrate | Slide 4: Step 3 Protect | Slide 5: Saveable Checklist CTA"
+    },
+    {
+      "id": 2,
+      "title": "How to Layer Skincare (Thinnest to Thickest)",
+      "slides": "Slide 1: Why Order Matters | Slide 2: Cleanser | Slide 3: Serum | Slide 4: Moisturizer | Slide 5: SPF + Cheat Sheet"
+    },
+    {
+      "id": 3,
+      "title": "5 Common Face-Washing Mistakes",
+      "slides": "Slide 1: Hook | Slide 2: Hot Water | Slide 3: Over-Scrubbing | Slide 4: Skipping Moisturizer | Slide 5: Gentle Fix Summary"
+    },
+    {
+      "id": 4,
+      "title": "Meet Everyday Ingredients: Vitamin C & Turmeric",
+      "slides": "Slide 1: Cover | Slide 2: Vitamin C Basics | Slide 3: Turmeric Heritage | Slide 4: Who It Suits | Slide 5: Routine Pairing"
+    },
+    {
+      "id": 5,
+      "title": "Oily vs. Dry Skin: Same 3 Steps, Smart Tweaks",
+      "slides": "Slide 1: Cover | Slide 2: Oily/Humid Picks | Slide 3: Dry/AC Picks | Slide 4: Combination Balance | Slide 5: Comment Your Type"
+    }
+  ],
+  "staticPostConcepts": [
+    { "id": 1, "title": "Simple Daily Care, Real Confidence", "concept": "Minimal cream & green typographic quote celebrating consistency over 10-step shelves." },
+    { "id": 2, "title": "Cleanse • Hydrate • Protect", "concept": "Visual 3-icon infographic summarizing the core campaign routine." },
+    { "id": 3, "title": "AC Office Skin Survival Tip", "concept": "Reminder to keep a lightweight moisturizer on your desk during long workdays." },
+    { "id": 4, "title": "Weekend Gentle Reset", "concept": "Calm Sunday self-care graphic encouraging gentle exfoliation once or twice a week." },
+    { "id": 5, "title": "Reading Your Label Made Easy", "concept": "Clean visual guide to checking key ingredients on the back of a face wash." },
+    { "id": 6, "title": "Travel-Light Routine Checklist", "concept": "Packing graphic highlighting 3 compact essentials for weekend trips." },
+    { "id": 7, "title": "Hydration Myth-Buster", "concept": "'Even oily skin needs lightweight moisture' — clean split-card visual." },
+    { "id": 8, "title": "Mid-Month Routine Check-In", "concept": "Community milestone graphic asking followers how Day 15 is going." },
+    { "id": 9, "title": "Confidence Without Filters", "concept": "Editorial green/cream card normalizing natural skin texture." },
+    { "id": 10, "title": "30-Day Finale Thank You", "concept": "Wrap-up celebration visual inviting followers to download the routine guide." }
+  ]
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 627" width="1200" height="627">
+  <rect width="1200" height="627" fill="#faf7f2" />
+  <rect x="40" y="40" width="1120" height="547" rx="28" fill="#ffffff" stroke="#2d6a4f" stroke-width="4" />
+  <rect x="40" y="40" width="36" height="547" rx="12" fill="#1b4332" />
+  <rect x="115" y="90" width="320" height="46" rx="23" fill="#e9f5ee" />
+  <text x="275" y="121" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#2d6a4f" text-anchor="middle">LINKEDIN CASE STUDY • 02/03</text>
+  <text x="115" y="245" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="bold" fill="#1b4332">Creator Tier Architecture</text>
+  <text x="115" y="305" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#52606d">Balancing Nano Trust &amp; Micro Education in Tier-2 Cities</text>
+  <rect x="115" y="380" width="960" height="110" rx="18" fill="#e9f5ee" />
+  <text x="155" y="446" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="bold" fill="#1b4332">Hypothetical Split: 10 Nano • 6 Micro • 2 Macro Creators</text>
+  <text x="115" y="545" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#52606d">Mamaearth – Glow With Confidence • Educational Digital Marketing Case Study</text>
+</svg>

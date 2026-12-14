@@ -1,0 +1,18 @@
+# OS & Editor temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Environment & credentials (never commit secrets)
+.env
+.env.local
+*.pem
+*.key
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+__pycache__/
+*.pyc

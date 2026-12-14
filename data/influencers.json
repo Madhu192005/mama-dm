@@ -1,0 +1,119 @@
+{
+  "disclaimer": "All influencer profiles, budgets, scores, and performance metrics are hypothetical placeholders for educational planning.",
+  "selectionCriteria": [
+    {
+      "criterion": "Audience Authenticity & Comment Quality",
+      "weight": "30%",
+      "description": "Genuine skincare/routine discussions in comments rather than generic bot-like replies."
+    },
+    {
+      "criterion": "Content Clarity & Visual Fit",
+      "weight": "25%",
+      "description": "Natural lighting, relatable storytelling, and alignment with the green/clean everyday aesthetic."
+    },
+    {
+      "criterion": "Regional & Language Relevance",
+      "weight": "25%",
+      "description": "Ability to connect with Tier-1 and Tier-2 Indian audiences in English, Hindi, or regional languages."
+    },
+    {
+      "criterion": "Responsible Messaging",
+      "weight": "20%",
+      "description": "Willingness to focus on consistent habits without making unsupported medical or miracle claims."
+    }
+  ],
+  "budgetAllocation": [
+    {
+      "tier": "Nano (1K–20K)",
+      "creatorsPlanned": "10 Creators (Hypothetical)",
+      "budgetShare": "30% (₹45,000*)",
+      "objective": "High-trust peer recommendations & UGC volume"
+    },
+    {
+      "tier": "Micro (20K–100K)",
+      "creatorsPlanned": "6 Creators (Hypothetical)",
+      "budgetShare": "45% (₹67,500*)",
+      "objective": "Routine walkthroughs & saveable educational Reels"
+    },
+    {
+      "tier": "Macro (100K+)",
+      "creatorsPlanned": "2 Creators (Hypothetical)",
+      "budgetShare": "25% (₹37,500*)",
+      "objective": "Broad launch-week awareness & Q&A reach"
+    }
+  ],
+  "influencers": [
+    {
+      "archetype": "Creator Persona A (College Lifestyle)",
+      "tier": "Nano",
+      "region": "Pune / Tier-2",
+      "niche": "Everyday Routines",
+      "estFollowers": "8K (Hypothetical)",
+      "estEngagementRate": "6.2% (Hypothetical)",
+      "estBudget": "₹4,500*",
+      "fitScore": "92/100*",
+      "contentFormat": "GRWM Reels & Story Polls",
+      "campaignRole": "Relatable daily habit building"
+    },
+    {
+      "archetype": "Creator Persona B (Regional Beauty)",
+      "tier": "Nano",
+      "region": "Jaipur / Hindi Belt",
+      "niche": "Budget Skincare",
+      "estFollowers": "14K (Hypothetical)",
+      "estEngagementRate": "5.8% (Hypothetical)",
+      "estBudget": "₹5,000*",
+      "fitScore": "90/100*",
+      "contentFormat": "Hindi YouTube Shorts",
+      "campaignRole": "Regional trust & vernacular reach"
+    },
+    {
+      "archetype": "Creator Persona C (Skincare Enthusiast)",
+      "tier": "Micro",
+      "region": "Bengaluru",
+      "niche": "Ingredient Literacy",
+      "estFollowers": "48K (Hypothetical)",
+      "estEngagementRate": "4.5% (Hypothetical)",
+      "estBudget": "₹12,000*",
+      "fitScore": "94/100*",
+      "contentFormat": "Carousel + Routine Reel",
+      "campaignRole": "Educational routine walkthroughs"
+    },
+    {
+      "archetype": "Creator Persona D (Working Mom / Family)",
+      "tier": "Micro",
+      "region": "Delhi NCR",
+      "niche": "Quick Self-Care",
+      "estFollowers": "65K (Hypothetical)",
+      "estEngagementRate": "4.1% (Hypothetical)",
+      "estBudget": "₹14,000*",
+      "fitScore": "88/100*",
+      "contentFormat": "Morning 5-Min Routine Video",
+      "campaignRole": "Time-saving face care adoption"
+    },
+    {
+      "archetype": "Creator Persona E (South India Lifestyle)",
+      "tier": "Micro",
+      "region": "Chennai",
+      "niche": "Humid-Weather Care",
+      "estFollowers": "52K (Hypothetical)",
+      "estEngagementRate": "4.8% (Hypothetical)",
+      "estBudget": "₹11,500*",
+      "fitScore": "91/100*",
+      "contentFormat": "Bilingual Shorts & Reels",
+      "campaignRole": "Climate-specific routine tips"
+    },
+    {
+      "archetype": "Creator Persona F (Metro Beauty Voice)",
+      "tier": "Macro",
+      "region": "Mumbai / Pan-India",
+      "niche": "Beauty & Confidence",
+      "estFollowers": "280K (Hypothetical)",
+      "estEngagementRate": "3.1% (Hypothetical)",
+      "estBudget": "₹20,000*",
+      "fitScore": "85/100*",
+      "contentFormat": "Launch Hero Reel + Q&A",
+      "campaignRole": "Broad campaign awareness"
+    }
+  ]
+}

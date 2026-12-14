@@ -1,0 +1,44 @@
+{
+  "disclaimer": "Hypothetical educational positioning scores for portfolio demonstration only.",
+  "attributes": [
+    "Natural Positioning",
+    "Affordability",
+    "Social Engagement",
+    "Ingredient Education",
+    "Regional Reach"
+  ],
+  "brands": [
+    {
+      "name": "Mamaearth (Proposed Campaign)",
+      "scores": [88, 82, 85, 84, 86],
+      "positioning": "Accessible nature-inspired everyday face care",
+      "priceTier": "Mass-Premium (INR 250–600)",
+      "primaryChannels": "Instagram, YouTube Shorts, Facebook",
+      "contentFocus": "Simple 3-step routines & everyday confidence"
+    },
+    {
+      "name": "Minimalist",
+      "scores": [45, 78, 82, 95, 72],
+      "positioning": "Clinical, transparent active-ingredient skincare",
+      "priceTier": "Mass-Premium (INR 299–699)",
+      "primaryChannels": "Instagram, YouTube",
+      "contentFocus": "Percentage-led ingredient education & minimalist labels"
+    },
+    {
+      "name": "Plum",
+      "scores": [84, 76, 86, 80, 75],
+      "positioning": "100% vegan, playful, clean beauty community",
+      "priceTier": "Mass-Premium (INR 275–650)",
+      "primaryChannels": "Instagram Reels, YouTube, Community",
+      "contentFocus": "Vibrant routines, cruelty-free ethos & creator collabs"
+    },
+    {
+      "name": "Dot & Key",
+      "scores": [70, 72, 88, 78, 68],
+      "positioning": "Aesthetic, fruit-plus-active modern skincare",
+      "priceTier": "Mid-Premium (INR 395–795)",
+      "primaryChannels": "Instagram Reels, Influencer Seeding",
+      "contentFocus": "Sensory textures, colorful packaging & Gen-Z trends"
+    }
+  ]
+}

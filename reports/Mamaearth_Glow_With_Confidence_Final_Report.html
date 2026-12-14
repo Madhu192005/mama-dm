@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mamaearth – Glow With Confidence | Final Campaign Report</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --green-dark: #1b4332;
+      --green-primary: #2d6a4f;
+      --green-medium: #40916c;
+      --green-light: #74c69d;
+      --green-soft: #e9f5ee;
+      --cream-bg: #faf7f2;
+      --cream-card: #f3ede2;
+      --text-dark: #1f2933;
+      --text-muted: #52606d;
+      --border: #dce5df;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+      background: var(--cream-bg);
+      color: var(--text-dark);
+      line-height: 1.65;
+      padding: 1.5rem;
+    }
+    .toolbar {
+      max-width: 980px;
+      margin: 0 auto 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      background: #fff;
+      padding: 0.85rem 1.25rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid var(--green-primary);
+    }
+    .btn-primary { background: var(--green-primary); color: #fff; }
+    .btn-outline { background: #fff; color: var(--green-primary); }
+    .report-container {
+      max-width: 980px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.5rem;
+    }
+    .cover-page {
+      background: linear-gradient(135deg, var(--green-dark), var(--green-primary));
+      color: #fff;
+      padding: 3.5rem 2.5rem;
+      border-radius: 12px;
+      margin-bottom: 2.5rem;
+    }
+    .cover-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.18);
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 1rem;
+    }
+    .cover-page h1 { font-size: 2.2rem; margin-bottom: 0.5rem; }
+    .cover-page p { color: var(--green-soft); font-size: 1.05rem; }
+    .cover-meta {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(255,255,255,0.22);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      font-size: 0.9rem;
+    }
+    .section {
+      margin-bottom: 2.25rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+      break-inside: avoid;
+    }
+    .section h2 {
+      color: var(--green-dark);
+      font-size: 1.35rem;
+      margin-bottom: 0.75rem;
+      border-left: 4px solid var(--green-primary);
+      padding-left: 0.75rem;
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.85rem; }
+    .card {
+      background: var(--cream-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+    }
+    .card h3 { color: var(--green-dark); font-size: 1rem; margin-bottom: 0.4rem; }
+    .card p, .card li { font-size: 0.9rem; color: var(--text-muted); }
+    .card ul { padding-left: 1.2rem; }
+    .kpi {
+      background: var(--green-soft);
+      border-radius: 8px;
+      padding: 0.9rem;
+      text-align: center;
+    }
+    .kpi strong { display: block; font-size: 1.45rem; color: var(--green-dark); }
+    .kpi span { font-size: 0.78rem; color: var(--text-muted); text-transform: uppercase; }
+    table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; font-size: 0.88rem; }
+    th, td { text-align: left; padding: 0.65rem 0.75rem; border-bottom: 1px solid var(--border); }
+    thead { background: var(--green-soft); color: var(--green-dark); }
+    .chart-wrap {
+      height: 280px;
+      background: var(--cream-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.85rem;
+      margin-top: 0.75rem;
+    }
+    .disclaimer-box {
+      background: var(--cream-card);
+      border-left: 4px solid #d97706;
+      padding: 0.85rem 1rem;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      margin-bottom: 1.5rem;
+    }
+    @media (max-width: 768px) {
+      .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+      .report-container { padding: 1.25rem; }
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toolbar { display: none !important; }
+      .report-container { border: none; padding: 0; max-width: 100%; }
+      .cover-page { page-break-after: always; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="../index.html" class="btn btn-outline">← Back to Portfolio Website</a>
+    <div>
+      <a href="Project_Case_Study.html" class="btn btn-outline">View Case Study</a>
+      <button onclick="window.print()" class="btn btn-primary" type="button">Print / Save as PDF</button>
+    </div>
+  </div>
+
+  <div class="report-container">
+    <!-- 1. COVER PAGE -->
+    <header class="cover-page">
+      <span class="cover-badge">Educational Digital Marketing Portfolio Report</span>
+      <h1>Mamaearth – Glow With Confidence</h1>
+      <p>Proposed 30-Day Digital Marketing &amp; Social Media Campaign Plan (Skincare &amp; Face Care • India)</p>
+      <div class="cover-meta">
+        <div><strong>Category:</strong> Skincare &amp; Face Care</div>
+        <div><strong>Target Market:</strong> India (Metro &amp; Tier-2)</div>
+        <div><strong>Campaign Duration:</strong> 30 Days (Proposed)</div>
+        <div><strong>Data Status:</strong> 100% Hypothetical / Simulated</div>
+      </div>
+    </header>
+
+    <div class="disclaimer-box">
+      <strong>Educational Disclaimer:</strong> This report is a proposed beginner digital marketing portfolio project. It is <strong>not</strong> an official Mamaearth campaign. All KPIs, influencer budgets, sentiment counts, and performance metrics are hypothetical placeholders created for educational demonstration.
+    </div>
+
+    <!-- 2. EXECUTIVE SUMMARY -->
+    <section class="section">
+      <h2>2. Executive Summary</h2>
+      <p>
+        The proposed <strong>"Glow With Confidence"</strong> campaign outlines a 30-day, education-first digital marketing strategy for Mamaearth's everyday face care category in India. Designed around a calm 3-step routine (Cleanse, Hydrate, Protect), the plan prioritizes short-form video (Instagram Reels and YouTube Shorts), transparent ingredient storytelling, and regional Nano/Micro creator partnerships to build consistent daily habits without exaggerated skincare claims.
+      </p>
+    </section>
+
+    <!-- 3. BRAND OVERVIEW -->
+    <section class="section">
+      <h2>3. Brand Overview</h2>
+      <p>
+        Mamaearth is positioned as an accessible, nature-inspired Indian personal care brand serving young urban and Tier-2 consumers. Within the crowded face care category, this proposed campaign emphasizes approachable everyday routines, clear ingredient literacy (such as Vitamin C and Turmeric), and budget-friendly value (INR 250–600 mass-premium range).
+      </p>
+    </section>
+
+    <!-- 4. CAMPAIGN OBJECTIVES -->
+    <section class="section">
+      <h2>4. Campaign Objectives</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Awareness (TOFU)</h3>
+          <p>Reach 1.45M+ hypothetical impressions across Metro and Tier-2 Indian youth via Reels and YouTube Shorts.</p>
+        </div>
+        <div class="card">
+          <h3>Education &amp; Engagement (MOFU)</h3>
+          <p>Achieve a 4.8% simulated engagement rate using saveable Carousels, routine checklists, and Story polls.</p>
+        </div>
+        <div class="card">
+          <h3>Consideration (BOFU)</h3>
+          <p>Drive a projected 2.4% link CTR to 3-step face care routine guides without making medical claims.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. TARGET AUDIENCE ANALYSIS -->
+    <section class="section">
+      <h2>5. Target Audience Analysis (4 Segments)</h2>
+      <div class="grid-2">
+        <div class="card"><h3>1. College &amp; First-Job Youth (18–24)</h3><p>Tier-1 &amp; Tier-2 university hubs; Reels-first discovery; prefers 3-minute routines under INR 450.</p></div>
+        <div class="card"><h3>2. Urban Young Professionals (25–34)</h3><p>Metros &amp; IT hubs; label-conscious; seeks lightweight care for AC offices and city humidity.</p></div>
+        <div class="card"><h3>3. Regional &amp; Vernacular Shoppers (22–38)</h3><p>Tier-2 &amp; Tier-3 towns; consumes Hindi/regional YouTube Shorts &amp; Facebook; values family trust.</p></div>
+        <div class="card"><h3>4. Busy Homemakers &amp; Parents (28–42)</h3><p>Pan-India; seeks practical 5-minute self-care and reliable everyday value packs.</p></div>
+      </div>
+    </section>
+
+    <!-- 6. THREE CUSTOMER PERSONAS -->
+    <section class="section">
+      <h2>6. Three Customer Personas</h2>
+      <div class="grid-3">
+        <div class="card"><h3>Aarav / Ananya (21, Pune)</h3><p><strong>Urban Skincare Starter:</strong> Wants a simple, affordable 3-step habit without 10-step confusion.</p></div>
+        <div class="card"><h3>Meera (29, Bengaluru)</h3><p><strong>Ingredient-Conscious Pro:</strong> Reads labels carefully; wants lightweight hydration for humid/AC days.</p></div>
+        <div class="card"><h3>Kavita (35, Jaipur)</h3><p><strong>Practical Family Buyer:</strong> Prefers Hindi/English Shorts and trustworthy, time-saving daily care.</p></div>
+      </div>
+    </section>
+
+    <!-- 7. COMPETITOR ANALYSIS -->
+    <section class="section">
+      <h2>7. Competitor Analysis (Hypothetical Benchmarks)</h2>
+      <table>
+        <thead>
+          <tr><th>Brand</th><th>Positioning</th><th>Price Tier</th><th>Primary Channels</th><th>Content Focus</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Mamaearth (Proposed)</strong></td><td>Accessible nature-inspired everyday care</td><td>INR 250–600</td><td>IG, YT Shorts, FB</td><td>3-step routines &amp; confidence</td></tr>
+          <tr><td><strong>Minimalist</strong></td><td>Clinical active-ingredient transparency</td><td>INR 299–699</td><td>Instagram, YouTube</td><td>Percentage-led education</td></tr>
+          <tr><td><strong>Plum</strong></td><td>100% vegan, playful clean beauty</td><td>INR 275–650</td><td>IG Reels, YouTube</td><td>Vibrant routines &amp; community</td></tr>
+          <tr><td><strong>Dot &amp; Key</strong></td><td>Aesthetic fruit + active skincare</td><td>INR 395–795</td><td>IG Reels, Seeding</td><td>Sensory textures &amp; Gen-Z trends</td></tr>
+        </tbody>
+      </table>
+      <div class="chart-wrap"><canvas id="reportCompetitorChart"></canvas></div>
+    </section>
+
+    <!-- 8. SOCIAL MEDIA STRATEGY -->
+    <section class="section">
+      <h2>8. Social Media Strategy</h2>
+      <div class="grid-4">
+        <div class="kpi"><strong>54%</strong><span>Instagram Focus</span></div>
+        <div class="kpi"><strong>30%</strong><span>YouTube Shorts</span></div>
+        <div class="kpi"><strong>12%</strong><span>Facebook Reach</span></div>
+        <div class="kpi"><strong>4%</strong><span>Pinterest / Blog</span></div>
+      </div>
+    </section>
+
+    <!-- 9. FIVE CONTENT PILLARS -->
+    <section class="section">
+      <h2>9. Five Content Pillars</h2>
+      <ul>
+        <li><strong>1. Skincare Education (25%):</strong> Layering order, AM/PM basics, common washing mistakes.</li>
+        <li><strong>2. Ingredient Transparency (20%):</strong> Clear, non-medical explainers on Vitamin C &amp; Turmeric.</li>
+        <li><strong>3. Daily Glow Routines (25%):</strong> Realistic 3-to-5-minute habits for college, office, and travel.</li>
+        <li><strong>4. Confidence &amp; Lifestyle (15%):</strong> Normalizing natural skin texture and consistency.</li>
+        <li><strong>5. Community &amp; UGC (15%):</strong> Story polls, creator Q&amp;As, and 30-day routine challenges.</li>
+      </ul>
+    </section>
+
+    <!-- 10. 30-DAY CONTENT CALENDAR SUMMARY -->
+    <section class="section">
+      <h2>10. 30-Day Content Calendar Summary</h2>
+      <p>The 30-day plan distributes 30 proposed posts across four weekly themes:</p>
+      <table>
+        <thead><tr><th>Phase</th><th>Days</th><th>Focus</th><th>Primary Formats</th></tr></thead>
+        <tbody>
+          <tr><td>Week 1: Tease &amp; Launch</td><td>Days 1–7</td><td>Campaign reveal &amp; 3-step routine intro</td><td>Reels, Shorts, Story Poll</td></tr>
+          <tr><td>Week 2: Education</td><td>Days 8–14</td><td>Layering order, gentle cleansers, humidity tips</td><td>Carousels, Shorts, Static</td></tr>
+          <tr><td>Week 3: Creator &amp; Community</td><td>Days 15–21</td><td>Regional Hindi Shorts, Nano/Micro creator GRWM</td><td>Reels, Story Sliders, FB</td></tr>
+          <tr><td>Week 4: Habit &amp; Finale</td><td>Days 22–30</td><td>Mistake busting, night reset &amp; 30-day recap</td><td>Carousels, Shorts, Polls</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 11. SAMPLE INSTAGRAM CONTENT -->
+    <section class="section">
+      <h2>11. Sample Instagram Content</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Static Post: Simple Daily Care</h3>
+          <p><strong>Copy:</strong> "Skincare doesn't need 10 bottles. Cleanse, hydrate, and protect in 3 simple steps."</p>
+          <p><strong>Tags:</strong> #GlowWithConfidence #SimpleSkincare</p>
+        </div>
+        <div class="card">
+          <h3>Story Poll: AM vs. PM Routine</h3>
+          <p><strong>Prompt:</strong> "Be honest — are you more consistent with your morning rush or night wind-down?"</p>
+          <p><strong>Goal:</strong> Two-way community engagement.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. REEL AND CAROUSEL STRATEGY -->
+    <section class="section">
+      <h2>12. Reel and Carousel Strategy</h2>
+      <p><strong>5 Detailed Reel Scripts</strong> (30–45s each) drive top-of-funnel discovery using relatable hooks ("Only have 3 minutes before your 9 AM lecture?"). <strong>5 Educational Carousels</strong> (5 slides each, 1080×1080 px) drive high save rates by turning routine order and washing mistakes into visual cheat sheets.</p>
+    </section>
+
+    <!-- 13. INFLUENCER MARKETING STRATEGY -->
+    <section class="section">
+      <h2>13. Influencer Marketing Strategy</h2>
+      <p>Creators are evaluated on four weighted criteria: Audience Authenticity (30%), Content Clarity &amp; Visual Fit (25%), Regional/Language Relevance (25%), and Responsible Non-Medical Messaging (20%). All creator profiles in this portfolio are hypothetical archetypes.</p>
+    </section>
+
+    <!-- 14. SAMPLE INFLUENCER BUDGET -->
+    <section class="section">
+      <h2>14. Sample Influencer Budget (Hypothetical ₹1.50L*)</h2>
+      <table>
+        <thead><tr><th>Tier</th><th>Planned Creators</th><th>Budget Share</th><th>Role</th></tr></thead>
+        <tbody>
+          <tr><td>Nano (1K–20K)</td><td>10 Creators*</td><td>30% (₹45,000*)</td><td>Peer trust &amp; regional GRWM UGC</td></tr>
+          <tr><td>Micro (20K–100K)</td><td>6 Creators*</td><td>45% (₹67,500*)</td><td>Routine walkthroughs &amp; ingredient literacy</td></tr>
+          <tr><td>Macro (100K+)</td><td>2 Creators*</td><td>25% (₹37,500*)</td><td>Launch-week awareness &amp; Q&amp;A</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 15. SOCIAL LISTENING ANALYSIS -->
+    <section class="section">
+      <h2>15. Social Listening Analysis (Hypothetical 4,250 Mentions)</h2>
+      <p>Simulated listening tracks #GlowWithConfidence, ingredient queries, and humidity/routine discussions across Instagram, YouTube Shorts, and Facebook.</p>
+      <div class="chart-wrap"><canvas id="reportSentimentChart"></canvas></div>
+    </section>
+
+    <!-- 16. CAMPAIGN KPI DASHBOARD -->
+    <section class="section">
+      <h2>16. Campaign KPI Dashboard (Hypothetical)</h2>
+      <div class="grid-4">
+        <div class="kpi"><strong>1.45M*</strong><span>Projected Reach</span></div>
+        <div class="kpi"><strong>4.8%*</strong><span>Engagement Rate</span></div>
+        <div class="kpi"><strong>620K*</strong><span>Video Views</span></div>
+        <div class="kpi"><strong>2.4%*</strong><span>Simulated Link CTR</span></div>
+      </div>
+    </section>
+
+    <!-- 17. PERFORMANCE ANALYSIS USING HYPOTHETICAL DATA -->
+    <section class="section">
+      <h2>17. Performance Analysis Using Hypothetical Data</h2>
+      <p>In the simulated 4-week trajectory, reach peaks in Week 3 (460K) during the creator education wave, while engagement rate peaks in Week 2 (5.2%) when saveable Carousels and ingredient Reels launch.</p>
+      <div class="chart-wrap"><canvas id="reportTrendChart"></canvas></div>
+    </section>
+
+    <!-- 18. CAMPAIGN INSIGHTS -->
+    <section class="section">
+      <h2>18. Campaign Insights</h2>
+      <ul>
+        <li>Short-form video (Instagram Reels + YouTube Shorts) accounts for 84% of projected reach.</li>
+        <li>Vernacular Hindi and regional Shorts bridge Tier-2 trust effectively.</li>
+        <li>Educational Carousels convert neutral ingredient questions into high-save assets.</li>
+      </ul>
+    </section>
+
+    <!-- 19. RECOMMENDATIONS -->
+    <section class="section">
+      <h2>19. Recommendations</h2>
+      <ul>
+        <li>Allocate 75% of creator budget to Nano &amp; Micro tiers for higher simulated engagement efficiency.</li>
+        <li>Repurpose top social listening FAQs into weekly Story Polls and Carousel slides.</li>
+        <li>Keep all skincare messaging focused on gentle daily consistency rather than clinical promises.</li>
+      </ul>
+    </section>
+
+    <!-- 20. PROJECT LIMITATIONS -->
+    <section class="section">
+      <h2>20. Project Limitations</h2>
+      <ul>
+        <li>All analytics, KPIs, creator budgets, and sentiment counts are simulated educational placeholders.</li>
+        <li>No live paid ad spend, A/B testing, or real social media publishing was executed.</li>
+        <li>Creative assets are SVG concept mockups rather than studio photography.</li>
+      </ul>
+    </section>
+
+    <!-- 21. CONCLUSION -->
+    <section class="section" style="border-bottom: none;">
+      <h2>21. Conclusion</h2>
+      <p>
+        <strong>Mamaearth – Glow With Confidence</strong> demonstrates how a structured, ethical, and beginner-accessible digital marketing framework can connect strategy, 30-day content planning, 69 custom creative assets, creator tiering, and social listening into one cohesive portfolio showcase.
+      </p>
+    </section>
+  </div>
+
+  <script>
+    if (typeof Chart !== "undefined") {
+      new Chart(document.getElementById("reportCompetitorChart"), {
+        type: "radar",
+        data: {
+          labels: ["Natural Positioning", "Affordability", "Social Engagement", "Ingredient Education", "Regional Reach"],
+          datasets: [
+            { label: "Mamaearth (Proposed)", data: [88, 82, 85, 84, 86], borderColor: "#1b4332", backgroundColor: "rgba(27,67,50,0.16)" },
+            { label: "Minimalist", data: [45, 78, 82, 95, 72], borderColor: "#40916c", backgroundColor: "rgba(64,145,108,0.10)" },
+            { label: "Plum", data: [84, 76, 86, 80, 75], borderColor: "#d97706", backgroundColor: "rgba(217,119,6,0.10)" },
+            { label: "Dot & Key", data: [70, 72, 88, 78, 68], borderColor: "#2b6cb0", backgroundColor: "rgba(43,108,176,0.10)" }
+          ]
+        },
+        options: { responsive: true, maintainAspectRatio: false, scales: { r: { min: 0, max: 100 } } }
+      });
+
+      new Chart(document.getElementById("reportSentimentChart"), {
+        type: "doughnut",
+        data: {
+          labels: ["Positive (64%)", "Neutral (25%)", "Negative (11%)"],
+          datasets: [{ data: [64, 25, 11], backgroundColor: ["#2d6a4f", "#d97706", "#c85a53"] }]
+        },
+        options: { responsive: true, maintainAspectRatio: false }
+      });
+
+      new Chart(document.getElementById("reportTrendChart"), {
+        type: "line",
+        data: {
+          labels: ["Week 1 (Tease)", "Week 2 (Launch)", "Week 3 (Education)", "Week 4 (Community)"],
+          datasets: [
+            { label: "Hypothetical Reach (K)", data: [240, 410, 460, 340], borderColor: "#1b4332", fill: true, backgroundColor: "rgba(27,67,50,0.12)" },
+            { label: "Engagement Rate (%)", data: [4.1, 5.2, 5.0, 4.7], borderColor: "#74c69d", yAxisID: "y1" }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            y: { beginAtZero: true },
+            y1: { position: "right", min: 0, max: 8, grid: { drawOnChartArea: false } }
+          }
+        }
+      });
+    }
+  </script>
+</body>
+</html>

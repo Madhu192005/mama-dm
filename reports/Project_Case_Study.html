@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Case Study | Mamaearth – Glow With Confidence</title>
+  <style>
+    :root {
+      --green-dark: #1b4332;
+      --green-primary: #2d6a4f;
+      --green-soft: #e9f5ee;
+      --cream-bg: #faf7f2;
+      --cream-card: #f3ede2;
+      --text-dark: #1f2933;
+      --text-muted: #52606d;
+      --border: #dce5df;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+      background: var(--cream-bg);
+      color: var(--text-dark);
+      line-height: 1.65;
+      padding: 1.5rem;
+    }
+    .toolbar {
+      max-width: 920px;
+      margin: 0 auto 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      background: #fff;
+      padding: 0.85rem 1.25rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid var(--green-primary);
+    }
+    .btn-primary { background: var(--green-primary); color: #fff; }
+    .btn-outline { background: #fff; color: var(--green-primary); }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.25rem;
+    }
+    h1 { color: var(--green-dark); font-size: 1.9rem; margin-bottom: 0.4rem; }
+    .subtitle { color: var(--text-muted); margin-bottom: 1.5rem; }
+    .distinction-box {
+      background: var(--green-soft);
+      border-left: 4px solid var(--green-primary);
+      padding: 1rem 1.2rem;
+      border-radius: 8px;
+      margin-bottom: 1.75rem;
+    }
+    .section { margin-bottom: 1.75rem; break-inside: avoid; }
+    .section h2 {
+      color: var(--green-dark);
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+      border-bottom: 2px solid var(--green-soft);
+      padding-bottom: 0.3rem;
+    }
+    .section p, .section li { font-size: 0.94rem; color: var(--text-muted); }
+    .section ul { padding-left: 1.25rem; margin-top: 0.4rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 0.75rem; }
+    .card { background: var(--cream-bg); border: 1px solid var(--border); border-radius: 8px; padding: 0.95rem; }
+    .card h3 { font-size: 0.98rem; color: var(--green-dark); margin-bottom: 0.35rem; }
+    @media (max-width: 768px) { .grid-3 { grid-template-columns: 1fr; } .container { padding: 1.25rem; } }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toolbar { display: none !important; }
+      .container { border: none; padding: 0; max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="../index.html" class="btn btn-outline">← Back to Portfolio Website</a>
+    <div>
+      <a href="Mamaearth_Glow_With_Confidence_Final_Report.html" class="btn btn-outline">Final Report</a>
+      <button onclick="window.print()" class="btn btn-primary" type="button">Print / Save as PDF</button>
+    </div>
+  </div>
+
+  <main class="container">
+    <h1>Project Case Study: Mamaearth – Glow With Confidence</h1>
+    <p class="subtitle">Educational Digital Marketing Portfolio Case Study • Skincare &amp; Face Care (India)</p>
+
+    <div class="distinction-box">
+      <strong>Proposed Strategy vs. Actual Execution:</strong>
+      This case study documents a <strong>proposed educational campaign</strong>, <strong>created SVG mockups</strong>, and <strong>simulated performance data</strong>. No real ads were run, no real influencer partnerships were signed, and no content was published to live social media channels.
+    </div>
+
+    <section class="section">
+      <h2>1. Problem Statement</h2>
+      <p>
+        First-time and young skincare buyers in India often feel overwhelmed by 10-step routines, conflicting social media advice, and heavy technical jargon. The challenge was to design an approachable, 30-day digital marketing campaign concept for Mamaearth's face care category that makes daily skincare feel simple, consistent, and relatable across Metro and Tier-2 audiences.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>2. Campaign Objectives</h2>
+      <ul>
+        <li>Define clear audience segments and personas for India's mass-premium face care market.</li>
+        <li>Build a 30-day multi-platform content calendar anchored by 5 educational pillars.</li>
+        <li>Produce a complete library of 69 cohesive creative mockups (SVG) ready for web presentation.</li>
+        <li>Model hypothetical KPIs, influencer tier budgets, and social listening workflows in an interactive dashboard.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>3. Research Methodology</h2>
+      <p>
+        Qualitative category observation of Indian D2C skincare positioning (comparing Mamaearth's accessible natural positioning against Minimalist, Plum, and Dot &amp; Key) combined with structured persona mapping and funnel-aligned content planning. All quantitative metrics were modeled as hypothetical educational benchmarks.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>4. Tools Used</h2>
+      <ul>
+        <li><strong>Frontend Web Stack:</strong> HTML5, CSS3 (Grid, Flexbox, CSS Variables, Print CSS), Vanilla JavaScript (ES6+).</li>
+        <li><strong>Data &amp; Visualization:</strong> JSON structured datasets and Chart.js 4.4.3 (Radar, Doughnut, Bar, Line charts).</li>
+        <li><strong>Creative Asset Generation:</strong> Programmatic SVG design templates (1080×1080, 1080×1920, 1200×627, 1600×500).</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>5. Project Workflow</h2>
+      <div class="grid-3">
+        <div class="card"><h3>Stage 1: Architecture</h3><p>Built the 9-module responsive portfolio shell with green/white/cream theme and sidebar navigation.</p></div>
+        <div class="card"><h3>Stage 2: Strategy &amp; Data</h3><p>Authored 7 JSON datasets covering 4 segments, 3 personas, 30-day calendar, scripts, influencers, and listening.</p></div>
+        <div class="card"><h3>Stage 3–4: Assets &amp; Docs</h3><p>Generated 69 SVG mockups, upgraded the interactive gallery, and created the Final Report, Case Study, and 12-slide Deck.</p></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>6. Deliverables</h2>
+      <ul>
+        <li>Interactive 9-module portfolio website (<code>index.html</code>) + Project Showcase section.</li>
+        <li>7 structured JSON datasets in <code>data/</code>.</li>
+        <li>69 exportable SVG creative assets in <code>assets/creatives/</code> with category filters, search, modal preview, and downloads.</li>
+        <li>21-section Final Campaign Report, Case Study, and 12-slide HTML Presentation.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>7. Analytical Approach</h2>
+      <p>
+        Rather than presenting static numbers, the dashboard separates channel KPIs (Instagram, YouTube Shorts, Facebook), tracks a 4-week simulated reach vs. engagement curve, and pairs sentiment percentages (64% Positive / 25% Neutral / 11% Negative) with 20 concrete comment-response playbooks.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>8. Key Learning</h2>
+      <ul>
+        <li>Structuring marketing data in separate JSON files makes dashboards maintainable and reusable across reports.</li>
+        <li>Balancing Nano/Micro creator trust with educational Carousels creates a stronger full-funnel story than awareness-only posts.</li>
+        <li>Responsible, non-medical skincare copy builds clarity and avoids misleading claims.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>9. Limitations</h2>
+      <ul>
+        <li>Simulated performance projections cannot replace real Meta/YouTube ad manager attribution data.</li>
+        <li>SVG mockups demonstrate layout, hierarchy, and copy rather than live studio photography or video production.</li>
+      </ul>
+    </section>
+
+    <section class="section" style="margin-bottom: 0;">
+      <h2>10. Future Improvements</h2>
+      <ul>
+        <li>Integrate CSV import/export alongside JSON for spreadsheet workflows.</li>
+        <li>Add A/B creative testing notes and UTM link-builder tools for real-world campaign readiness.</li>
+        <li>Conduct small-scale user surveys to validate persona assumptions with primary Indian consumer feedback.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

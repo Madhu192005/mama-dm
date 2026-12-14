@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mamaearth – Glow With Confidence | Digital Marketing Portfolio</title>
+
+  <!-- Link to our custom green, white & cream stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Chart.js library loaded from CDN for interactive charts -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+  <!-- Mobile Top Bar (only visible on smaller screens) -->
+  <header class="mobile-header">
+    <strong>Mamaearth – Glow With Confidence</strong>
+    <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation menu">Menu</button>
+  </header>
+
+  <!-- Sidebar Navigation -->
+  <aside id="sidebar" class="sidebar" aria-label="Campaign Modules">
+    <div class="brand-box">
+      <span class="brand-badge">Educational Portfolio</span>
+      <h1>Mamaearth</h1>
+      <p>Glow With Confidence • India</p>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#brand-overview" class="nav-link active"><span class="nav-num">1</span> Brand Overview</a></li>
+      <li><a href="#audience-competitors" class="nav-link"><span class="nav-num">2</span> Audience &amp; Competitors</a></li>
+      <li><a href="#social-strategy" class="nav-link"><span class="nav-num">3</span> Social Media Strategy</a></li>
+      <li><a href="#content-calendar" class="nav-link"><span class="nav-num">4</span> 30-Day Content Calendar</a></li>
+      <li><a href="#creative-gallery" class="nav-link"><span class="nav-num">5</span> Creative Gallery</a></li>
+      <li><a href="#influencer-strategy" class="nav-link"><span class="nav-num">6</span> Influencer Strategy</a></li>
+      <li><a href="#social-listening" class="nav-link"><span class="nav-num">7</span> Social Listening</a></li>
+      <li><a href="#analytics-dashboard" class="nav-link"><span class="nav-num">8</span> Analytics Dashboard</a></li>
+      <li><a href="#final-report" class="nav-link"><span class="nav-num">9</span> Final Campaign Report</a></li>
+      <li><a href="#project-showcase" class="nav-link"><span class="nav-num">10</span> Project Showcase</a></li>
+    </ul>
+
+    <div class="sidebar-footer">
+      <p><strong>Disclaimer:</strong> Proposed student/beginner campaign using hypothetical sample data only.</p>
+    </div>
+  </aside>
+
+  <!-- Main Content Area -->
+  <main class="main-content">
+
+    <!-- Top Educational Notice -->
+    <div class="disclaimer-banner" role="note">
+      <div>
+        <strong>Educational Portfolio Project:</strong> This is a <em>proposed</em> digital marketing campaign for
+        <strong>Mamaearth – Glow With Confidence</strong> (Skincare &amp; Face Care, India), not an official brand campaign.
+      </div>
+      <span class="hypothetical-tag">All Metrics Hypothetical</span>
+    </div>
+
+    <!-- ===================================================================
+         MODULE 1: Brand Overview
+         =================================================================== -->
+    <section id="brand-overview" class="module-section">
+      <div class="section-header">
+        <div>
+          <h2>1. Brand Overview</h2>
+          <p class="section-subtitle">Campaign positioning, core objectives, and proposed scope for India's face care market</p>
+        </div>
+        <span class="hypothetical-tag">Proposed Concept</span>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3>Brand Positioning</h3>
+          <p>
+            Mamaearth is positioned around accessible, nature-inspired everyday personal care in India.
+            This campaign focuses on <strong>everyday face care routines</strong> that feel simple, gentle, and approachable for young Indian consumers.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Campaign Theme</h3>
+          <p>
+            <strong>"Glow With Confidence"</strong> encourages consistent 3-step daily habits (Cleanse, Hydrate, Protect)
+            rather than complicated 10-step routines or unrealistic beauty standards.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Campaign Objectives (30 Days)</h3>
+          <ul>
+            <li>Build awareness among Tier-1 &amp; Tier-2 young adults.</li>
+            <li>Educate on gentle, everyday face care habits.</li>
+            <li>Drive community engagement via Reels, Shorts, and creator stories.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid-4" style="margin-top: 1.25rem;">
+        <div class="kpi-card">
+          <div class="kpi-label">Target Market</div>
+          <div class="kpi-value">India</div>
+          <div class="kpi-note">Metro + Tier-2 Cities</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Category</div>
+          <div class="kpi-value">Face Care</div>
+          <div class="kpi-note">Cleansers, Serums, SPF</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Duration</div>
+          <div class="kpi-value">30 Days</div>
+          <div class="kpi-note">4 Weekly Phases</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Proposed Budget</div>
+          <div class="kpi-value">₹5.0L*</div>
+          <div class="kpi-note">*Hypothetical Allocation</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         MODULE 2: Target Audience & Competitor Analysis
+         =================================================================== -->
+    <section id="audience-competitors" class="module-section">
+      <div class="section-header">
+        <div>
+          <h2>2. Target Audience &amp; Competitor Analysis</h2>
+          <p class="section-subtitle">Primary Indian buyer personas and hypothetical category positioning</p>
+        </div>
+        <span class="hypothetical-tag">Hypothetical Benchmarks</span>
+      </div>
+
+      <h3 style="margin-bottom: 0.75rem;">Four Target Audience Segments (India)</h3>
+      <div class="grid-2" id="audienceSegmentsGrid">
+        <!-- Populated dynamically from data/stage2-content.json -->
+      </div>
+
+      <h3 style="margin: 1.5rem 0 0.75rem;">Three Customer Personas</h3>
+      <div class="grid-3" id="customerPersonasGrid">
+        <!-- Populated dynamically from data/stage2-content.json -->
+      </div>
+
+      <div class="grid-2" style="margin-top: 1.25rem; align-items: start;">
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Brand</th>
+                <th>Positioning</th>
+                <th>Price Tier</th>
+                <th>Primary Content Focus</th>
+              </tr>
+            </thead>
+            <tbody id="competitorTableBody">
+              <!-- Populated dynamically from data/competitors.json -->
+            </tbody>
+          </table>
+        </div>
+        <div class="chart-box">
+          <canvas id="competitorRadarChart" aria-label="Competitor Positioning Radar Chart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         MODULE 3: Social Media Marketing Strategy
+         =================================================================== -->
+    <section id="social-strategy" class="module-section">
+      <div class="section-header">
+        <div>
+          <h2>3. Social Media Marketing Strategy</h2>
+          <p class="section-subtitle">Channel roles, content pillars, and marketing funnel alignment</p>
+        </div>
+      </div>
+
+      <div class="grid-4">
+        <div class="card">
+          <h3>Instagram (54% Focus)</h3>
+          <p><strong>Role:</strong> Discovery &amp; Community</p>
+          <p>Reels for reach, Carousels for saves, and Story Polls for daily two-way interaction.</p>
+        </div>
+        <div class="card">
+          <h3>YouTube Shorts (30% Focus)</h3>
+          <p><strong>Role:</strong> Education &amp; Search</p>
+          <p>60-second routine tutorials and Hindi/English ingredient explainers for Tier-2 audiences.</p>
+        </div>
+        <div class="card">
+          <h3>Facebook (12% Focus)</h3>
+          <p><strong>Role:</strong> Family &amp; Regional Reach</p>
+          <p>Shareable checklists, static reminders, and community Q&amp;A posts.</p>
+        </div>
+        <div class="card">
+          <h3>Pinterest / Blog (4% Focus)</h3>
+          <p><strong>Role:</strong> Evergreen Guides</p>
+          <p>Infographic routine checklists driving long-tail organic clicks.</p>
+        </div>
+      </div>
+
+      <h3 style="margin: 1.5rem 0 0.75rem;">Five Core Content Pillars</h3>
+      <div class="grid-3" id="fivePillarsGrid">
+        <!-- Populated dynamically from data/stage2-content.json -->
+      </div>
+
+      <h3 style="margin: 1.5rem 0 0.75rem;">Five Detailed Reel Scripts</h3>
+      <div class="grid-2" id="reelScriptsContainer">
+        <!-- Populated dynamically from data/stage2-content.json -->
+      </div>
+
+      <h3 style="margin: 1.5rem 0 0.75rem;">Five Carousel Outlines</h3>
+      <div class="grid-2" id="carouselOutlinesContainer">
+        <!-- Populated dynamically from data/stage2-content.json -->
+      </div>
+
+      <h3 style="margin: 1.5rem 0 0.75rem;">Ten Static Post Concepts</h3>
+      <div class="grid-2" id="staticConceptsContainer">
+        <!-- Populated dynamically from data/stage2-content.json -->
+      </div>
+
+      <div class="card" style="margin-top: 1.25rem;">
+        <h3>Funnel Mapping</h3>
+        <ul>
+          <li><strong>Top of Funnel (Awareness):</strong> Short-form Reels &amp; Shorts with relatable hooks.</li>
+          <li><strong>Middle of Funnel (Consideration):</strong> Saveable Carousels &amp; micro-creator routine walkthroughs.</li>
+          <li><strong>Bottom of Funnel (Action):</strong> Clear routine bundles and link-in-bio guide CTAs.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         MODULE 4: 30-Day Content Calendar
+         =================================================================== -->
+    <section id="content-calendar" class="module-section">
+      <div class="section-header">
+        <div>
+          <h2>4. 30-Day Content Calendar</h2>
+          <p class="section-subtitle">Filterable 1-month publishing plan (Educational Mockup — Not Scheduled)</p>
+        </div>
+        <span id="calendarCount" class="hypothetical-tag">30 Posts</span>
+      </div>
+
+      <!-- Interactive Filters -->
+      <div class="filter-bar">
+        <div class="filter-group">
+          <label for="platformFilter">Platform:</label>
+          <select id="platformFilter">
+            <option value="All">All Platforms</option>
+            <option value="Instagram">Instagram</option>
+            <option value="YouTube Shorts">YouTube Shorts</option>
+            <option value="Facebook">Facebook</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="typeFilter">Content Type:</label>
+          <select id="typeFilter">
+            <option value="All">All Types</option>
+            <option value="Reel/Video">Reel / Video</option>
+            <option value="Carousel">Carousel</option>
+            <option value="Static Post">Static Post</option>
+            <option value="Story/Poll">Story / Poll</option>
+          </select>
+        </div>
+
+        <button id="resetCalendarBtn" class="btn btn-outline" type="button">Reset Filters</button>
+      </div>
+
+      <!-- Calendar Cards Container (rendered by js/calendar.js) -->
+      <div id="calendarGrid" class="calendar-grid"></div>
+    </section>
+
+    <!-- ===================================================================
+         MODULE 5: Social Media Creative Gallery
+         =================================================================== -->
+    <section id="creative-gallery" class="module-section">
+      <div class="section-header">
+        <div>
+          <h2>5. Social Media Creative Gallery</h2>
+          <p class="section-subtitle">Complete library of 69 educational SVG mockups with dimensions, preview modal, and downloads</p>
+        </div>
+        <span id="creativeCountBadge" class="hypothetical-tag">69 Assets</span>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-group">
+          <label for="creativeCategoryFilter">Category:</label>
+          <select id="creativeCategoryFilter">
+            <option value="All">All Categories (69)</option>
+            <option value="Instagram Static">Instagram Static (10)</option>
+            <option value="Carousel Slides">Carousel Slides (25)</option>
+            <option value="Stories">Stories (10)</option>
+            <option value="Reel Covers">Reel Covers (5)</option>
+            <option value="Facebook">Facebook Posts (5)</option>
+            <option value="LinkedIn">LinkedIn Graphics (3)</option>
+            <option value="Influencer Collabs">Influencer Collabs (3)</option>
+            <option value="Campaign Banners">Campaign Banners (4)</option>
+            <option value="Initial Concepts">Initial Concepts (4)</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="creativeSearchInput">Search:</label>
+          <input id="creativeSearchInput" class="search-input" type="search" placeholder="Search title, tag, platform..." />
+        </div>
+
+        <button id="resetGalleryBtn" class="btn btn-outline" type="button">Reset</button>
+      </div>
+
+      <!-- Creative Cards Grid (rendered by js/gallery.js) -->
+      <div id="creativeGalleryGrid" class="grid-3"></div>
+    </section>
+
+    <!-- ===================================================================
+         MODULE 6: Influencer Marketing Strategy
+         =================================================================== -->
+    <section id="influencer-strategy" class="module-section">
+      <div class="section-header">
+        <div>
+          <h2>6. Influencer Marketing Strategy</h2>
+          <p class="section-subtitle">Tiered creator personas and hypothetical comparison matrix</p>
+        </div>
+        <span class="hypothetical-tag">Hypothetical Creator Data</span>
+      </div>
+
+      <h3 style="margin-bottom: 0.75rem;">Influencer Selection Criteria</h3>
+      <div class="grid-2" id="influencerCriteriaGrid" style="margin-bottom: 1.25rem;">
+        <!-- Populated dynamically from data/influencers.json -->
+      </div>
+
+      <h3 style="margin-bottom: 0.5rem;">Hypothetical Influencer Budget Allocation (₹1.50L*)</h3>
+      <div class="table-wrapper" style="margin-bottom: 1.5rem;">
+        <table>
+          <thead>
+            <tr>
+              <th>Creator Tier</th>
+              <th>Creators Planned</th>
+              <th>Budget Share</th>
+              <th>Primary Objective</th>
+            </tr>
+          </thead>
+          <tbody id="influencerBudgetBody">
+            <!-- Populated dynamically from data/influencers.json -->
+          </tbody>
+        </table>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-group">
+          <label for="tierFilter">Filter by Tier:</label>
+          <select id="tierFilter">
+            <option value="All">All Tiers</option>
+            <option value="Nano">Nano (1K–20K)</option>
+            <option value="Micro">Micro (20K–100K)</option>
+            <option value="Macro">Macro (100K+)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Creator Archetype</th>
+              <th>Tier</th>
+              <th>Region</th>
+              <th>Niche</th>
+              <th>Est. Followers</th>
+              <th>Est. Engagement</th>
+              <th>Est. Budget</th>
+              <th>Fit Score</th>
+              <th>Planned Format</th>
+              <th>Campaign Role</th>
+            </tr>
+          </thead>
+          <tbody id="influencerTableBody">
+            <!-- Populated dynamically from data/influencers.json -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         MODULE 7: Social Listening & Sentiment Analysis
+         =================================================================== -->
+    <section id="social-listening" class="module-section">
+      <div class="section-header">
+        <div>
+          <h2>7. Social Listening &amp; Sentiment Analysis</h2>
+          <p class="section-subtitle">Hypothetical conversation volume, sentiment split, and community response plan</p>
+        </div>
+        <span class="hypothetical-tag">Hypothetical Sample</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="chart-box">
+          <canvas id="sentimentChart" aria-label="Sentiment Breakdown Doughnut Chart"></canvas>
+        </div>
+        <div class="chart-box">
+          <canvas id="topicVolumeChart" aria-label="Conversation Topic Volume Bar Chart"></canvas>
+        </div>
+      </div>
+
+      <div class="grid-3" id="sentimentThemesGrid" style="margin-top: 1.25rem;">
+        <!-- Populated dynamically from data/sentiment-data.json -->
+      </div>
+
+      <h3 style="margin: 1.5rem 0 0.5rem;">Social Listening Tracker</h3>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Tracked Keyword Group</th>
+              <th>Platforms</th>
+              <th>Cadence</th>
+              <th>Escalation / Action Rule</th>
+            </tr>
+          </thead>
+          <tbody id="listeningTrackerBody">
+            <!-- Populated dynamically from data/sentiment-data.json -->
+          </tbody>
+        </table>
+      </div>
+
+      <h3 style="margin: 1.5rem 0 0.5rem;">20 Hypothetical Sentiment Comments</h3>
+      <div class="filter-bar">
+        <div class="filter-group">
+          <label for="commentSentimentFilter">Filter Sentiment:</label>
+          <select id="commentSentimentFilter">
+            <option value="All">All Sentiments (20)</option>
+            <option value="Positive">Positive</option>
+            <option value="Neutral">Neutral</option>
+            <option value="Negative">Negative</option>
+          </select>
+        </div>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Platform</th>
+              <th>Sentiment</th>
+              <th>Hypothetical Comment</th>
+              <th>Planned Response</th>
+            </tr>
+          </thead>
+          <tbody id="sentimentCommentsBody">
+            <!-- Populated dynamically from data/sentiment-data.json -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         MODULE 8: Campaign Analytics Dashboard
+         =================================================================== -->
+    <section id="analytics-dashboard" class="module-section">
+      <div class="section-header">
+        <div>
+          <h2>8. Campaign Analytics Dashboard</h2>
+          <p class="section-subtitle">Interactive KPI projections and 4-week performance trends</p>
+        </div>
+        <span class="hypothetical-tag">Hypothetical Projections</span>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-group">
+          <label for="channelKpiSelect">View KPIs by Channel:</label>
+          <select id="channelKpiSelect">
+            <option value="all">All Channels Combined</option>
+            <option value="instagram">Instagram</option>
+            <option value="youtube">YouTube Shorts</option>
+            <option value="facebook">Facebook</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid-4">
+        <div class="kpi-card">
+          <div class="kpi-label">Hypothetical Reach</div>
+          <div class="kpi-value" id="kpiReach">1.45M</div>
+          <div class="kpi-note">Projected 30-Day Total</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Engagement Rate</div>
+          <div class="kpi-value" id="kpiEngagement">4.8%</div>
+          <div class="kpi-note">Likes, Comments, Saves</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Video Views</div>
+          <div class="kpi-value" id="kpiViews">620K</div>
+          <div class="kpi-note">Reels &amp; Shorts</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Link CTR</div>
+          <div class="kpi-value" id="kpiCtr">2.4%</div>
+          <div class="kpi-note">Simulated Click-Through</div>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top: 1.25rem;">
+        <div class="chart-box">
+          <canvas id="weeklyTrendChart" aria-label="Weekly Reach and Engagement Trend Chart"></canvas>
+        </div>
+        <div class="chart-box">
+          <canvas id="channelShareChart" aria-label="Channel Reach Contribution Chart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         MODULE 9: Final Campaign Report
+         =================================================================== -->
+    <section id="final-report" class="module-section">
+      <div class="section-header">
+        <div>
+          <h2>9. Final Campaign Report</h2>
+          <p class="section-subtitle">Executive summary, key hypothetical takeaways, and downloadable export</p>
+        </div>
+        <span class="hypothetical-tag">Portfolio Summary</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Executive Summary</h3>
+          <p>
+            The proposed <strong>"Glow With Confidence"</strong> campaign demonstrates a structured, beginner-friendly
+            digital marketing plan tailored for India's face care audience. By combining short-form educational video,
+            clear ingredient storytelling, and regional Nano/Micro creators, the strategy balances broad awareness with
+            meaningful community engagement.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Key Recommendations</h3>
+          <ul>
+            <li>Prioritize <strong>Instagram Reels &amp; YouTube Shorts</strong> (84% combined focus) for routine education.</li>
+            <li>Use <strong>Nano &amp; Micro creators</strong> in Tier-2 cities to build authentic regional trust.</li>
+            <li>Monitor social listening weekly to turn common skincare questions into helpful Carousel posts.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="report-actions">
+        <button id="downloadReportBtn" class="btn btn-primary" type="button">Download Campaign Report (.txt)</button>
+        <button id="printReportBtn" class="btn btn-outline" type="button">Print / Save as PDF</button>
+        <a href="reports/Mamaearth_Glow_With_Confidence_Final_Report.html" class="btn btn-outline">Open Full 21-Section Report</a>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         MODULE 10: Project Showcase
+         =================================================================== -->
+    <section id="project-showcase" class="module-section">
+      <div class="section-header">
+        <div>
+          <h2>10. Project Showcase</h2>
+          <p class="section-subtitle">Portfolio overview, deliverables, selected mockups, and documentation links</p>
+        </div>
+        <span class="hypothetical-tag">Portfolio Hub</span>
+      </div>
+
+      <!-- Campaign Cover Banner -->
+      <div style="margin-bottom: 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); overflow: hidden;">
+        <img src="assets/creatives/banner-01.svg" alt="Mamaearth – Glow With Confidence Campaign Cover Banner" style="width: 100%; display: block;" />
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3>Project Summary</h3>
+          <p>
+            A complete beginner-friendly Digital Marketing portfolio for <strong>Mamaearth – Glow With Confidence</strong> (Skincare &amp; Face Care, India), combining 30-day planning, 69 SVG creative assets, creator tiering, and interactive Chart.js analytics using hypothetical data.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Campaign Objectives</h3>
+          <ul>
+            <li>Promote simple 3-step daily face care habits (Cleanse, Hydrate, Protect).</li>
+            <li>Educate Tier-1 &amp; Tier-2 audiences via Reels, Shorts, and Carousels.</li>
+            <li>Model simulated KPIs and social listening workflows responsibly.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Tools &amp; Stack Used</h3>
+          <ul>
+            <li>HTML5, CSS3 (Grid/Flexbox/Print), Vanilla JavaScript (ES6+)</li>
+            <li>Chart.js 4.4.3 &amp; structured JSON datasets</li>
+            <li>Programmatic SVG Creative Mockups (69 assets)</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 style="margin: 1.5rem 0 0.75rem;">Selected Creative Mockups &amp; Analytics Snapshot</h3>
+      <div class="grid-4">
+        <div class="card">
+          <img src="assets/creatives/ig-static-01.svg" alt="IG Static Sample" style="width:100%; border-radius:6px;" />
+          <p style="margin-top:0.4rem; font-size:0.82rem;"><strong>IG Static (1080×1080)</strong></p>
+        </div>
+        <div class="card">
+          <img src="assets/creatives/ig-carousel-01-s1.svg" alt="Carousel Sample" style="width:100%; border-radius:6px;" />
+          <p style="margin-top:0.4rem; font-size:0.82rem;"><strong>Carousel Slide (1080×1080)</strong></p>
+        </div>
+        <div class="card">
+          <img src="assets/creatives/li-graphic-01.svg" alt="LinkedIn Sample" style="width:100%; border-radius:6px;" />
+          <p style="margin-top:0.4rem; font-size:0.82rem;"><strong>LinkedIn Graphic (1200×627)</strong></p>
+        </div>
+        <div class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
+          <div>
+            <h3>Analytics Snapshot*</h3>
+            <p style="font-size:0.84rem; margin-top:0.35rem;"><strong>1.45M</strong> Projected Reach</p>
+            <p style="font-size:0.84rem;"><strong>4.8%</strong> Engagement Rate</p>
+            <p style="font-size:0.84rem;"><strong>64%</strong> Positive Sentiment</p>
+          </div>
+          <a href="#analytics-dashboard" class="btn btn-outline btn-sm" style="margin-top:0.75rem; text-align:center;">View Live Charts ↑</a>
+        </div>
+      </div>
+
+      <h3 style="margin: 1.5rem 0 0.75rem;">Documentation &amp; Repository Links</h3>
+      <div class="report-actions" style="margin-top: 0;">
+        <a href="reports/Mamaearth_Glow_With_Confidence_Final_Report.html" class="btn btn-primary">Final Campaign Report (21 Sections)</a>
+        <a href="reports/Project_Case_Study.html" class="btn btn-outline">Project Case Study</a>
+        <a href="Mamaearth_Glow_With_Confidence_Presentation.html" class="btn btn-outline">12-Slide Presentation</a>
+        <a href="https://github.com/Madhu192005/mama-dm" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub Repository</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Lightbox Preview Modal for Creative Gallery -->
+  <div id="creativeModal" class="modal-overlay" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <button id="modalCloseBtn" class="modal-close" type="button" aria-label="Close preview">&times;</button>
+      <h3 id="modalTitle">Creative Preview</h3>
+      <p id="modalMeta" style="font-size: 0.85rem; color: var(--green-primary); font-weight: 600;"></p>
+      <div class="modal-image-wrap">
+        <img id="modalPreviewImg" src="" alt="Creative Preview" />
+      </div>
+      <div id="modalCarouselControls" class="modal-carousel-controls">
+        <div>
+          <button id="modalPrevSlideBtn" class="btn btn-outline btn-sm" type="button">← Prev Slide</button>
+          <span id="modalSlideIndicator" style="font-size: 0.84rem; font-weight: 600; margin: 0 0.5rem;">Slide 1 of 5</span>
+          <button id="modalNextSlideBtn" class="btn btn-outline btn-sm" type="button">Next Slide →</button>
+        </div>
+        <button id="modalDownloadAllBtn" class="btn btn-primary btn-sm" type="button">Download All 5 Slides</button>
+      </div>
+      <p id="modalCaption" style="font-size: 0.9rem; color: var(--text-dark); margin-bottom: 0.35rem;"></p>
+      <p id="modalHashtags" style="font-size: 0.82rem; color: var(--green-primary); font-weight: 600; margin-bottom: 1rem;"></p>
+      <button id="modalDownloadBtn" class="btn btn-primary" type="button">Download This SVG</button>
+    </div>
+  </div>
+
+  <!-- JavaScript Modules (loaded in order) -->
+  <script src="js/calendar.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/report.js"></script>
+  <script src="js/stage2.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "disclaimer": "All analytics KPIs and trend figures are hypothetical projections for an educational portfolio.",
+  "kpisByChannel": {
+    "all": {
+      "reach": "1.45M",
+      "engagementRate": "4.8%",
+      "videoViews": "620K",
+      "linkCtr": "2.4%"
+    },
+    "instagram": {
+      "reach": "780K",
+      "engagementRate": "5.4%",
+      "videoViews": "340K",
+      "linkCtr": "2.7%"
+    },
+    "youtube": {
+      "reach": "430K",
+      "engagementRate": "4.2%",
+      "videoViews": "235K",
+      "linkCtr": "2.1%"
+    },
+    "facebook": {
+      "reach": "240K",
+      "engagementRate": "3.1%",
+      "videoViews": "45K",
+      "linkCtr": "1.8%"
+    }
+  },
+  "weeklyTrend": {
+    "labels": ["Week 1 (Tease)", "Week 2 (Launch)", "Week 3 (Education)", "Week 4 (Community)"],
+    "reachThousands": [240, 410, 460, 340],
+    "engagementRatePercent": [4.1, 5.2, 5.0, 4.7]
+  },
+  "channelShare": {
+    "labels": ["Instagram", "YouTube Shorts", "Facebook", "Pinterest / Blog"],
+    "reachPercent": [54, 30, 12, 4]
+  }
+}
